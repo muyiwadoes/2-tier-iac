@@ -1,0 +1,20 @@
+variable "vpc_name" {}
+variable "vpc_cidr" {}
+variable "igw_name" {}
+variable "public_cidr1" {}
+variable "public_subnet1" {}
+variable "public_cidr2" {}
+variable "public_subnet2" {}
+variable "private_cidr1" {}
+variable "private_subnet1" {}
+variable "private_cidr2" {}
+variable "private_subnet2" {}
+variable "eip_name1" {}
+variable "eip_name2" {}
+
+variable "ngw_name1" {}
+variable "ngw_name2" {}
+variable "public_rt_name1" {}
+variable "public_rt_name2" {}
+variable "private_rt_name1" {}
+variable "private_rt_name2" {}
